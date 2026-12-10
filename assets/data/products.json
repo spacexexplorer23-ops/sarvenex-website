@@ -7,19 +7,118 @@
     "url_bn": "https://chamberbook.sarvenex.com/bn/",
     "icon": "➕",
     "color": "#0A7D5F",
-    "category": { "en": "Clinics & pharmacies", "bn": "ক্লিনিক ও ফার্মেসি" },
-    "tagline": { "en": "Doctor serials on WhatsApp. No queue at the counter.", "bn": "WhatsApp-এ ডাক্তারের সিরিয়াল। কাউন্টারে লাইন নেই।" },
+    "category": {
+      "en": "Clinics & doctor chambers",
+      "bn": "ক্লিনিক ও ডাক্তারের চেম্বার"
+    },
+    "tagline": {
+      "en": "Doctor serials on WhatsApp. No queue at the counter.",
+      "bn": "WhatsApp-এ ডাক্তারের সিরিয়াল। কাউন্টারে লাইন নেই।"
+    },
     "description": {
       "en": "Patients book a serial on your shop's WhatsApp and get their number, approximate time and fee. The counter sees the live queue on one phone.",
       "bn": "রোগী আপনার দোকানের WhatsApp-এ সিরিয়াল নেন, সঙ্গে পান নম্বর, আনুমানিক সময় আর ফি। কাউন্টারে এক ফোনেই লাইভ লাইন দেখা যায়।"
     },
     "features": {
-      "en": ["24×7 WhatsApp booking", "Free reminders from your own WhatsApp", "Doctor leave notices", "Free chamber website"],
-      "bn": ["২৪×৭ WhatsApp বুকিং", "নিজের WhatsApp থেকে ফ্রি রিমাইন্ডার", "ডাক্তার ছুটিতে থাকলে নোটিস", "ফ্রি চেম্বার ওয়েবসাইট"]
+      "en": [
+        "24×7 WhatsApp booking",
+        "Free reminders from your own WhatsApp",
+        "Doctor leave notices",
+        "Free chamber website"
+      ],
+      "bn": [
+        "২৪×৭ WhatsApp বুকিং",
+        "নিজের WhatsApp থেকে ফ্রি রিমাইন্ডার",
+        "ডাক্তার ছুটিতে থাকলে নোটিস",
+        "ফ্রি চেম্বার ওয়েবসাইট"
+      ]
     },
     "platforms": "Android · Web",
     "languages": "বাংলা · हिन्दी · English",
-    "schema": { "applicationCategory": "BusinessApplication", "operatingSystem": "Android, Web" }
+    "schema": {
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, Web"
+    }
+  },
+  {
+    "id": "labbook",
+    "name": "LabBook",
+    "status": "live",
+    "url": "https://labbook.sarvenex.com/",
+    "icon": "🧪",
+    "color": "#0E7C86",
+    "category": {
+      "en": "Pathology labs",
+      "bn": "প্যাথলজি ল্যাব"
+    },
+    "tagline": {
+      "en": "The digital register for pathology labs.",
+      "bn": "প্যাথলজি ল্যাবের ডিজিটাল খাতা।"
+    },
+    "description": {
+      "en": "Billing, barcoded sample tubes, result entry with normal ranges and custom PDF reports sent on WhatsApp. Admin, technician and collector each see only their own work.",
+      "bn": "বিল, বারকোড লাগানো স্যাম্পল টিউব, নরমাল রেঞ্জসহ রেজাল্ট এন্ট্রি আর নিজের মতো PDF রিপোর্ট, WhatsApp-এ পাঠানো যায়। অ্যাডমিন, টেকনিশিয়ান আর কালেক্টর শুধু নিজের কাজটুকুই দেখেন।"
+    },
+    "features": {
+      "en": [
+        "Barcode sample tubes, scanned by phone",
+        "High/low values flagged automatically",
+        "PDF reports on WhatsApp",
+        "Dues and collector cash tracking"
+      ],
+      "bn": [
+        "বারকোড টিউব, ফোনেই স্ক্যান",
+        "হাই/লো মান নিজে থেকেই চিহ্নিত",
+        "WhatsApp-এ PDF রিপোর্ট",
+        "বাকি আর কালেক্টরের টাকার হিসাব"
+      ]
+    },
+    "platforms": "Android · Web",
+    "languages": "বাংলা · हिन्दी · English",
+    "schema": {
+      "applicationCategory": "MedicalApplication",
+      "operatingSystem": "Android, Web"
+    }
+  },
+  {
+    "id": "oshudhkhata",
+    "name": "OshudhKhata",
+    "status": "live",
+    "url": "https://oshudhkhata.sarvenex.com/",
+    "icon": "💊",
+    "color": "#2563EB",
+    "category": {
+      "en": "Pharmacies & distributors",
+      "bn": "ওষুধের দোকান ও ডিস্ট্রিবিউটর"
+    },
+    "tagline": {
+      "en": "Your whole medicine shop's accounts, on one phone.",
+      "bn": "ওষুধের দোকানের পুরো হিসাব, এক ফোনেই।"
+    },
+    "description": {
+      "en": "Fast billing by name or barcode with earliest-expiry batches first, stock entry by photographing supplier invoices, expiry alerts, credit ledger and GST reports. For retail shops and wholesalers.",
+      "bn": "নাম বা বারকোডে দ্রুত বিল, আগে মেয়াদ শেষ হওয়া ব্যাচ আগে বিক্রি, সাপ্লায়ারের বিলের ছবি তুলে স্টক তোলা, মেয়াদের সতর্কতা, উধারের খাতা আর GST রিপোর্ট। খুচরো দোকান আর পাইকার দুজনের জন্যই।"
+    },
+    "features": {
+      "en": [
+        "Sell loose tablets or full strips",
+        "Stock in from invoice photo or PDF",
+        "Expiry and low-stock alerts",
+        "GSTR-1 / 3B reports for your CA"
+      ],
+      "bn": [
+        "খুচরো ট্যাবলেট বা পুরো স্ট্রিপ",
+        "বিলের ছবি বা PDF থেকে স্টক",
+        "মেয়াদ আর কম স্টকের সতর্কতা",
+        "CA-র জন্য GSTR-1 / 3B রিপোর্ট"
+      ]
+    },
+    "platforms": "Android · Web",
+    "languages": "বাংলা · हिन्दी · English",
+    "schema": {
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, Web"
+    }
   },
   {
     "id": "1localstop-billing",
@@ -28,19 +127,38 @@
     "url": "",
     "icon": "🧾",
     "color": "#16A34A",
-    "category": { "en": "Shops & retailers", "bn": "দোকান ও খুচরো ব্যবসা" },
-    "tagline": { "en": "Billing, stock and barcodes on your phone.", "bn": "মোবাইলেই বিল, স্টক আর বারকোড।" },
+    "category": {
+      "en": "Shops & retailers",
+      "bn": "দোকান ও খুচরো ব্যবসা"
+    },
+    "tagline": {
+      "en": "Billing, stock and barcodes on your phone.",
+      "bn": "মোবাইলেই বিল, স্টক আর বারকোড।"
+    },
     "description": {
       "en": "An Android billing and inventory app for local shops, made for clothing, shoe and gift stores. Prints bills and barcode labels on Bluetooth thermal printers.",
       "bn": "লোকাল দোকানের জন্য Android বিলিং ও স্টক অ্যাপ, জামাকাপড়, জুতো আর গিফটের দোকানের কথা ভেবে বানানো। Bluetooth থার্মাল প্রিন্টারে বিল আর বারকোড লেবেল ছাপে।"
     },
     "features": {
-      "en": ["Barcode create, print & scan", "Stock updates itself", "Invoices and sales reports", "Thermal printer ready"],
-      "bn": ["বারকোড বানানো, ছাপা, স্ক্যান", "স্টক নিজে থেকেই আপডেট", "ইনভয়েস আর বিক্রির রিপোর্ট", "থার্মাল প্রিন্টার সাপোর্ট"]
+      "en": [
+        "Barcode create, print & scan",
+        "Stock updates itself",
+        "Invoices and sales reports",
+        "Thermal printer ready"
+      ],
+      "bn": [
+        "বারকোড বানানো, ছাপা, স্ক্যান",
+        "স্টক নিজে থেকেই আপডেট",
+        "ইনভয়েস আর বিক্রির রিপোর্ট",
+        "থার্মাল প্রিন্টার সাপোর্ট"
+      ]
     },
     "platforms": "Android",
     "languages": "বাংলা · English",
-    "schema": { "applicationCategory": "BusinessApplication", "operatingSystem": "Android" }
+    "schema": {
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android"
+    }
   },
   {
     "id": "1localstop-bazar",
@@ -49,19 +167,38 @@
     "url": "",
     "icon": "🛒",
     "color": "#22C55E",
-    "category": { "en": "Village shops & customers", "bn": "গ্রামের দোকান ও ক্রেতা" },
-    "tagline": { "en": "Order from the shops near you.", "bn": "পাড়ার দোকান থেকে অর্ডার।" },
+    "category": {
+      "en": "Village shops & customers",
+      "bn": "গ্রামের দোকান ও ক্রেতা"
+    },
+    "tagline": {
+      "en": "Order from the shops near you.",
+      "bn": "পাড়ার দোকান থেকে অর্ডার।"
+    },
     "description": {
       "en": "A simple local marketplace for groceries, vegetables, fish and meat. Order by text or voice, then pick up or get home delivery. Pay the shop directly by cash or UPI.",
       "bn": "মুদি, সবজি, মাছ আর মাংসের জন্য সহজ লোকাল বাজার। লিখে বা ভয়েসে অর্ডার দিন, দোকান থেকে নিন বা বাড়িতে আনিয়ে নিন। টাকা সরাসরি দোকানে, নগদ বা UPI-তে।"
     },
     "features": {
-      "en": ["Text or voice orders", "Pickup or home delivery", "Cash / UPI to the shop", "Works on low internet"],
-      "bn": ["লিখে বা ভয়েসে অর্ডার", "দোকানে নেওয়া বা হোম ডেলিভারি", "দোকানে নগদ / UPI", "কম নেটেও চলে"]
+      "en": [
+        "Text or voice orders",
+        "Pickup or home delivery",
+        "Cash / UPI to the shop",
+        "Works on low internet"
+      ],
+      "bn": [
+        "লিখে বা ভয়েসে অর্ডার",
+        "দোকানে নেওয়া বা হোম ডেলিভারি",
+        "দোকানে নগদ / UPI",
+        "কম নেটেও চলে"
+      ]
     },
     "platforms": "Android",
     "languages": "বাংলা · English",
-    "schema": { "applicationCategory": "ShoppingApplication", "operatingSystem": "Android" }
+    "schema": {
+      "applicationCategory": "ShoppingApplication",
+      "operatingSystem": "Android"
+    }
   },
   {
     "id": "showfolio",
@@ -70,19 +207,38 @@
     "url": "",
     "icon": "✨",
     "color": "#7C3AED",
-    "category": { "en": "Students, freelancers & creators", "bn": "ছাত্রছাত্রী, ফ্রিল্যান্সার ও ক্রিয়েটর" },
-    "tagline": { "en": "Your animated portfolio website in minutes.", "bn": "কয়েক মিনিটে নিজের অ্যানিমেটেড পোর্টফোলিও ওয়েবসাইট।" },
+    "category": {
+      "en": "Students, freelancers & creators",
+      "bn": "ছাত্রছাত্রী, ফ্রিল্যান্সার ও ক্রিয়েটর"
+    },
+    "tagline": {
+      "en": "Your animated portfolio website in minutes.",
+      "bn": "কয়েক মিনিটে নিজের অ্যানিমেটেড পোর্টফোলিও ওয়েবসাইট।"
+    },
     "description": {
       "en": "Pick a template, add your photos and details, and share a link to a moving, animated portfolio site. No coding needed.",
       "bn": "টেমপ্লেট বেছে নিন, ছবি আর তথ্য দিন, তারপর অ্যানিমেটেড পোর্টফোলিও সাইটের লিংক শেয়ার করুন। কোডিং লাগবে না।"
     },
     "features": {
-      "en": ["Ready animated templates", "Made on your phone", "Shareable link", "Google or mobile OTP login"],
-      "bn": ["তৈরি অ্যানিমেটেড টেমপ্লেট", "মোবাইলেই বানানো", "শেয়ার করার লিংক", "Google বা মোবাইল OTP লগইন"]
+      "en": [
+        "Ready animated templates",
+        "Made on your phone",
+        "Shareable link",
+        "Google or mobile OTP login"
+      ],
+      "bn": [
+        "তৈরি অ্যানিমেটেড টেমপ্লেট",
+        "মোবাইলেই বানানো",
+        "শেয়ার করার লিংক",
+        "Google বা মোবাইল OTP লগইন"
+      ]
     },
     "platforms": "Android · Web",
     "languages": "English",
-    "schema": { "applicationCategory": "DesignApplication", "operatingSystem": "Android, Web" }
+    "schema": {
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Android, Web"
+    }
   },
   {
     "id": "quran-app",
@@ -91,18 +247,37 @@
     "url": "",
     "icon": "📖",
     "color": "#0E7490",
-    "category": { "en": "Reading & listening", "bn": "পড়া ও শোনা" },
-    "tagline": { "en": "Ad-free Quran reading and listening.", "bn": "বিজ্ঞাপন ছাড়া কুরআন পড়া ও শোনা।" },
+    "category": {
+      "en": "Reading & listening",
+      "bn": "পড়া ও শোনা"
+    },
+    "tagline": {
+      "en": "Ad-free Quran reading and listening.",
+      "bn": "বিজ্ঞাপন ছাড়া কুরআন পড়া ও শোনা।"
+    },
     "description": {
       "en": "Ayah-by-ayah Arabic text with translations, reciter audio with offline downloads, Qibla direction and local prayer times. Coming to Google Play.",
       "bn": "আয়াত ধরে আরবি আর অনুবাদ, তিলাওয়াত শোনা আর অফলাইনে ডাউনলোড, কিবলার দিক আর নামাজের সময়। Google Play-তে আসছে।"
     },
     "features": {
-      "en": ["No ads", "Offline audio", "Qibla & prayer times", "Translations"],
-      "bn": ["বিজ্ঞাপন নেই", "অফলাইন অডিও", "কিবলা ও নামাজের সময়", "অনুবাদ"]
+      "en": [
+        "No ads",
+        "Offline audio",
+        "Qibla & prayer times",
+        "Translations"
+      ],
+      "bn": [
+        "বিজ্ঞাপন নেই",
+        "অফলাইন অডিও",
+        "কিবলা ও নামাজের সময়",
+        "অনুবাদ"
+      ]
     },
     "platforms": "Android",
     "languages": "العربية · বাংলা · English",
-    "schema": { "applicationCategory": "LifestyleApplication", "operatingSystem": "Android" }
+    "schema": {
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android"
+    }
   }
 ]
