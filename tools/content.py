@@ -11,8 +11,8 @@ SITE = {
     "tagline": "Building What's Next",
     "email": "info@sarvenex.com",
     # One place to change the WhatsApp number used across the site (country code, no +).
-    "whatsapp": "919382053515",
-    "whatsapp_display": "+91 93820 53515",
+    "whatsapp": "918328741152",
+    "whatsapp_display": "+91 83287 41152",
     "region": "Nadia, West Bengal, India",
     # Add the real profile URLs as each one goes live; they feed the schema "sameAs".
     "social": {
